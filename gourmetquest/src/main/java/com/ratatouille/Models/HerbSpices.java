@@ -12,10 +12,10 @@ public class HerbSpices extends FoodCategories {
     "Lemongrass", "Curry Leaves", "Celery Leaf", "Thyme", "Dill", "Sage", "Tarragon", "Marjoram", "Fennel Leaves", "Pandan Leaves",
     "Kaffir Lime Leaves", "Bay Laurel"
     );
-    public static List<String> listOfSpices = List.of("Salt", "Cinnamon", "Anise", "Caraway", "Ginger", "Cassia", "Cardamom", "Onion Powder", 
+    public static List<String> listOfSpices = List.of("Salt","Table Salt", "Cinnamon", "Anise", "Caraway", "Ginger", "Cassia", "Cardamom", "Onion Powder", 
     "Garlic Powder", "Chili Pepper", "Cumin", "Paprika", "Wasabi", "Jalapeño", "Black Pepper", "Turmeric", "Bay Leaves", "Smoked Paprika", "Cayenne Pepper", 
     "Red Pepper Flakes", "Dried Oregano", "Dried Thyme", "Nutmeg", "Curry Powder", "Allspice", "White Pepper", "Cloves", "Coriander Seeds", "Mustard Seeds", 
-    "Fennel Seeds", "Star Anise", "Chili Powder", "Garlic Flakes", "Onion Flakes"
+    "Fennel Seeds", "Star Anise", "Chili Powder", "Garlic Flakes", "Onion Flakes", "Annatto powder"
     );
     List<String> herbs;
     List<String> spices;

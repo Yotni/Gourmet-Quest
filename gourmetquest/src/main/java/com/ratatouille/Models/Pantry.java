@@ -32,10 +32,10 @@ public class Pantry extends FoodCategories{
 
     // Baking Ingredients
     "Baking Powder", "Baking Soda", "Yeast", "Vanilla Extract", "Cocoa Powder", "Chocolate Chips", "Powdered Sugar", "Brown Sugar", "White Sugar", 
-    "Granulated Sugar", "Molasses", "Corn Syrup", "Honey",
+    "Granulated Sugar", "Molasses", "Corn Syrup", "Honey", "Tablea",
 
     // Other Staples
-    "Shortening", "Margarine"
+    "Shortening", "Margarine", "Water"
 );
 
 

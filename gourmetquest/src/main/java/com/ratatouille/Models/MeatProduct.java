@@ -15,7 +15,7 @@ public class MeatProduct extends FoodCategories{
                                                         
     //https://www.onlyfoods.net/category/meat
     public static List<String> ListOfFishes = List.of("Salmon", "Cod", "Fish Fillet", "Tuna", "Anchovies", "Haddock", "Trout", "Bass", "Mackerel", "Sardines", "Tilapia", "Catfish", "Milkfish", 
-    "Herring", "Snapper", "Grouper",
+    "Herring", "Snapper", "Grouper","Tuyo",
     //fish at top ^
     // Crustaceans 
     "Lobster", "Crab", "Prawn", "Shrimp",

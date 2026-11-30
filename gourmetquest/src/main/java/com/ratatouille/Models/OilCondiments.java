@@ -16,7 +16,7 @@ public class OilCondiments extends FoodCategories {
         "Fish Sauce", "Chili Garlic Sauce",
         "Gravy", "Cheese Sauce"
     );
-    public static List<String> listOfOils = List.of( "Canola Oil", "Olive Oil", "Vegetable Oil",
+    public static List<String> listOfOils = List.of( "Canola Oil", "Olive Oil", "Vegetable Oil", "Neutral oil",
         "Sunflower Oil", "Sesame Oil", "Coconut Oil", "Corn Oil", "Peanut Oil", "Soybean Oil", "Avocado Oil", "Butter", "Margarine", "Ghee"
     );
 
