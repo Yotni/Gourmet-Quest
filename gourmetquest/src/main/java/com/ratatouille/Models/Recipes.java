@@ -3,14 +3,14 @@ package com.ratatouille.Models;
 import java.util.*;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-
+import com.fasterxml.jackson.annotation.JsonProperty;
 import com.ratatouille.App;
 
 @JsonIgnoreProperties({"id", "image"})
 public class Recipes {
 
     Scanner scanner = new Scanner(System.in);
-
+    
     private  String name;
     private List<String> ingredients;
     private List<String> instructions;
@@ -22,6 +22,7 @@ public class Recipes {
     private int caloriesPerServing;
     private List<String> tags;
     private List<String> mealType;
+    @JsonProperty("Url")
     private String Url;
 
     Recipes(){}
@@ -77,6 +78,7 @@ public class Recipes {
     public List<String> getMealType (){
         return mealType;
     }
+    @JsonProperty("Url")
     public String getUrl () {
        return Url; 
     }

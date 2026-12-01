@@ -14,9 +14,9 @@ public class FileHandler {
 
     public static final Scanner scanner = new Scanner(System.in);
 
-    public static final File FilePathRecipes = new File("gourmetquest\\src\\main\\java\\Data\\RecipesData.json");
-    public static final File FilePathSaving = new File("gourmetquest\\src\\main\\Data\\SavedRecipes.json");
-    public static final File FilePathToDoList = new File("gourmetquest\\src\\main\\Data\\RecipeToDoList.json");
+    public static final File FilePathRecipes = new File("Gourmet-Quest\\gourmetquest\\src\\main\\java\\com\\ratatouille\\Data\\RecipesData.json");
+    public static final File FilePathSaving = new File("Gourmet-Quest\\gourmetquest\\src\\main\\java\\com\\ratatouille\\Data\\SavedRecipes.json");
+    public static final File FilePathToDoList = new File("Gourmet-Quest\\gourmetquest\\src\\main\\java\\com\\ratatouille\\Data\\RecipeToDoList.json");
 
     private static final ObjectMapper mapper = new ObjectMapper();
 
@@ -235,4 +235,138 @@ public class FileHandler {
     return totalBasketsByCategory;
     }
     
+    public void executeRemovalOfIngredients (String ingredientsPick, String removedIngredient) {
+        if(ingredientsPick.equals("1")) {
+
+            if (produced.getVegetables().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from vegetables.");
+            }
+            else if (produced.getFruits().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from fruits.");
+            }
+        }
+        else if(ingredientsPick.equals("2")) {
+
+            if (meatProduct.getLandMeats().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from land meats.");
+            }
+            else if (meatProduct.getFishes().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from fishes.");
+            }
+            else if (meatProduct.getProcessedMeats().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from processed meats.");
+            }
+        }
+        else if(ingredientsPick.equals("3")) {
+
+            if (herbSpices.getHerbs().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from herbs.");
+            }
+            else if (herbSpices.getSpices().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from spices.");
+            }
+        }
+        else if(ingredientsPick.equals("4")) {
+
+            if (oilCondiments.getCondiments().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from condiments.");
+            }
+            else if (oilCondiments.getOils().remove(removedIngredient)){
+            System.out.println(removedIngredient + " was removed from oils.");
+            }
+            else if (oilCondiments.getSauces().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from sauces.");
+            }
+        }
+        else if(ingredientsPick.equals("5")) {
+
+            if (dairy.getMilks().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from milks.");
+            }
+            else if (dairy.getCheeses().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from cheeses.");
+            }
+            else if (dairy.getButters().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from butters.");
+            }
+            else if (dairy.getCreams().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from creams.");
+            }
+        }
+        else if(ingredientsPick.equals("6")) {
+
+            if (pantry.getGrains().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from Grains.");
+            }
+            else if (pantry.getCannedGoods().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from Canned Goods.");
+            }
+            else if (pantry.getBakingStaples().remove(removedIngredient)){
+                System.out.println(removedIngredient + " was removed from Baking Staples.");
+            }
+        }
+    }
+
+    public static Recipes generateRandomRecipe(String randomCategory) {
+
+        Random random = new Random();
+
+        List<Recipes> recipes = null;
+        try {
+            recipes = deserialize(FilePathRecipes);
+        } catch (FileNotFoundException e) {
+            App.handleException(e);
+            return null; 
+        } catch (IOException e) {
+            App.handleException(e);
+            return null; 
+        }
+        List<Recipes> listOfResults = new ArrayList<>();
+
+        for (Recipes recipe : recipes) {
+            if(recipe.getMealType().contains(randomCategory)) {
+                listOfResults.add(recipe);
+            }
+        }
+        int randomInt = random.nextInt(listOfResults.size()); 
+
+        Recipes randomRecipe = listOfResults.get(randomInt);
+
+        randomRecipe.DisplayFood();
+        return randomRecipe;
+    }
+
+    public List<String> getTotalIngredients() {
+        List<String> basketVegetables = produced.getVegetables();
+        List<String> basketFruits = produced.getFruits();
+        List<String> basketLandMeats = meatProduct.getLandMeats();
+        List<String> basketFishes = meatProduct.getFishes();
+        List<String> basketProcessedMeats = meatProduct.getProcessedMeats();
+        List<String> basketSpices = herbSpices.getSpices();
+        List<String> basketHerbs = herbSpices.getHerbs();
+        List<String> basketCondiments = oilCondiments.getCondiments();
+        List<String> basketSauces = oilCondiments.getSauces();
+        List<String> basketOils = oilCondiments.getOils();
+        List<String> basketMilks = dairy.getMilks();
+        List<String> basketCheeses= dairy.getCheeses();
+        List<String> baskettCreams = dairy.getCreams();
+        List<String> basketButters = dairy.getButters();
+        List<String> basketGrains = pantry.getGrains();
+        List<String> basketCannedGoods = pantry.getCannedGoods();
+        List<String> basketBakingStaples = pantry.getBakingStaples();
+
+
+        List<List<String>> allIngredients = List.of(basketVegetables, basketFruits, basketLandMeats, basketFishes, 
+                                            basketProcessedMeats, basketSpices, basketHerbs, basketCondiments, basketSauces, 
+                                            basketOils, basketMilks, basketCheeses, baskettCreams, basketButters, basketGrains,
+                                            basketCannedGoods, basketBakingStaples
+                                        );
+
+        List<String> TotalBasket = new ArrayList<>();
+
+        for (List<String> ingredient : allIngredients) {
+            TotalBasket.addAll(ingredient);
+        }
+        return TotalBasket;
+    }
 }

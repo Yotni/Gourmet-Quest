@@ -1,0 +1,14 @@
+[ {
+  "name" : "Racuszki (Polish Apple Pancakes)",
+  "ingredients" : [ "1 cup flour", "1 egg", "3/4 cup milk", "1 tbsp sugar", "1 tsp baking powder", "1 apple, grated or thinly sliced", "Oil for frying" ],
+  "instructions" : [ "Place the flour, sugar, and baking powder in a bowl and whisk to combine.", "In a separate bowl, beat the egg with the milk. Pour the wet mixture into the dry ingredients and stir until a thick batter forms. Do not overmix.", "Fold the grated or thinly sliced apple into the batter so the pieces are distributed throughout.", "Heat a thin layer of oil in a skillet over medium heat. The oil should shimmer lightly but should not smoke.", "Spoon small portions of batter into the skillet, leaving space between each pancake. Flatten thick portions slightly so the centers cook through.", "Cook for 2-3 minutes, until the undersides are golden and the edges begin to set. Flip carefully.", "Cook the second side for another 2-3 minutes, or until golden and the center is no longer wet. Reduce the heat if the outside browns too quickly.", "Transfer to a plate and repeat with the remaining batter, adding a little oil as needed." ],
+  "prepTimeMinutes" : 10,
+  "cookTimeMinutes" : 12,
+  "servings" : 3,
+  "difficulty" : "Easy",
+  "cuisine" : [ "Polish" ],
+  "caloriesPerServing" : 0,
+  "tags" : [ "Apple", "Pancakes" ],
+  "mealType" : [ "Breakfast" ],
+  "Url" : "https://en.wikibooks.org/wiki/Cookbook%3ARacuszki_(Polish_Pancakes)"
+} ]

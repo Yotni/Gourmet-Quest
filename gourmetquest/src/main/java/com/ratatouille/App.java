@@ -105,7 +105,6 @@ public class App {
         clearScreen();
         SavedRecipes : while (true) {
             System.out.println("Recipes you have saved [[TD] Add to-do list | [D] Delete saved recipe]: ");
-            System.out.println("-".repeat(150));
 
             List<Recipes> listOfResults = new ArrayList<>();
 
