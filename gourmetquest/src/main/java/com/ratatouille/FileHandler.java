@@ -14,7 +14,7 @@ public class FileHandler {
 
     public static final Scanner scanner = new Scanner(System.in);
 
-    public static final File FilePathRecipes = new File("gourmetquest\\src\\main\\Data\\Breakfast.json");
+    public static final File FilePathRecipes = new File("gourmetquest\\src\\main\\java\\Data\\RecipesData.json");
     public static final File FilePathSaving = new File("gourmetquest\\src\\main\\Data\\SavedRecipes.json");
     public static final File FilePathToDoList = new File("gourmetquest\\src\\main\\Data\\RecipeToDoList.json");
 

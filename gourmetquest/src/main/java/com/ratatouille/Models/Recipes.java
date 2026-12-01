@@ -6,7 +6,7 @@ import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
 import com.ratatouille.App;
 
-@JsonIgnoreProperties({"id", "image", "Url"})
+@JsonIgnoreProperties({"id", "image"})
 public class Recipes {
 
     Scanner scanner = new Scanner(System.in);
@@ -22,11 +22,12 @@ public class Recipes {
     private int caloriesPerServing;
     private List<String> tags;
     private List<String> mealType;
+    private String Url;
 
     Recipes(){}
 
     Recipes(String name, List<String> ingredients, List<String> instructions, int prepTimeMinutes, int cookTimeMinutes,
-        int servings, String difficulty, List<String> cuisine, int caloriesPerServing, List<String> tags, List<String> mealTypes) {
+        int servings, String difficulty, List<String> cuisine, int caloriesPerServing, List<String> tags, List<String> mealTypes, String Url) {
 
             this.name = name;
             this.ingredients = ingredients;
@@ -39,6 +40,7 @@ public class Recipes {
             this.caloriesPerServing = caloriesPerServing;
             this.tags = tags;
             this.mealType = mealTypes;
+            this.Url = Url;
      }
 
     // Getters
@@ -75,6 +77,9 @@ public class Recipes {
     public List<String> getMealType (){
         return mealType;
     }
+    public String getUrl () {
+       return Url; 
+    }
     
     public void DisplayFood(){
         App.clearScreen();
@@ -83,6 +88,9 @@ public class Recipes {
             int j = 1;
             
             System.out.println("Name: " + name);
+            String clickableLink = "\033]8;;" + Url + "\033\\" + Url + "\033]8;;\033\\";
+        
+            System.out.println("URL : " + clickableLink);
             System.out.println("Origin: " + cuisine);
             System.out.println("Difficulty: " + difficulty);
             

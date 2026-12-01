@@ -187,46 +187,6 @@
     "Url": "https://en.wikibooks.org/wiki/Cookbook:Bacon_Cheese_Omelet"
   },
   {
-    "id": 4,
-    "name": "Baking Powder Biscuits",
-    "ingredients": [
-      "Flour 2 cups (240 ml)",
-      "Baking powder 1 Tbsp (15 ml)",
-      "Salt ⅓ tsp (2 ml)",
-      "Lard or shortening ⅓ cup (80 ml)",
-      "Milk 1 cup (240 ml) for drop biscuits or ¾ cup (180 ml) for cut biscuits"
-    ],
-    "instructions": [
-      "Mix the dry ingredients.",
-      "Cut in the fat, preferably as you would for an apple crisp or traditional pie crust.",
-      "Add the milk, mixing only as needed to wet the dough or batter.",
-      "If doing drop biscuits, plop the batter by large spoonfuls onto a greased or parchment-lined cookie sheet. Otherwise, for cut biscuits:",
-      "Give the dough a quick knead.",
-      "Roll the dough out to ½ inch thick, using flour as needed to avoid sticking.",
-      "Cut circles with a 2.5-inch cookie cutter, or carve hexagons (a honeycomb pattern) with a knife.",
-      "Space the biscuits 1 inch apart on the cookie sheet.",
-      "Bake 10-12 minutes in a 450°F oven, stopping when lightly browned on top.",
-      "Serve hot."
-    ],
-    "prepTimeMinutes": 33,
-    "cookTimeMinutes": 12,
-    "servings": 0,
-    "difficulty": "Easy",
-    "cuisine": [
-      "United States"
-    ],
-    "caloriesPerServing": 25,
-    "tags": [
-      "Baking recipes",
-      "Biscuit recipes"
-    ],
-    "image": "",
-    "mealType": [
-      "Breakfast"
-    ],
-    "Url": "https://en.wikibooks.org/wiki/Cookbook:Baking_Powder_Biscuits"
-  },
-  {
     "id": 5,
     "name": "Banana Bread I",
     "ingredients": [
@@ -2084,28 +2044,6 @@
       "Breakfast"
     ],
     "Url": "https://kusinaph.com/recipes/champorado/"
-  },
-  {
-    "id": 0,
-    "name": "",
-    "ingredients": [],
-    "instructions": [],
-    "prepTimeMinutes": 0,
-    "cookTimeMinutes": 0,
-    "servings": 0,
-    "difficulty": "",
-    "cuisine": [
-      ""
-    ],
-    "caloriesPerServing": 0,
-    "tags": [
-      ""
-    ],
-    "image": "",
-    "mealType": [
-      ""
-    ],
-    "Url": ""
   },
   {
     "id": 51,
