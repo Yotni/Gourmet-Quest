@@ -242,17 +242,72 @@ public class App {
         }
             
     }
-    // private static void RandomRecipes () {
-    //     System.out.println("Choose a meal type: ");
-    //     System.out.println("[1] Breakfast");
-    //     System.out.println("[2] Lunch");
-    //     System.out.println("[4] Dessert ");
-    //     System.out.println("[5] Appetizer");
-    //     System.out.print("Choose Your Path: ");
+    private static void RandomRecipes() {
+        clearScreen();
+        String randomCategory = null;
+        RandomRecipes :while (true) {
+            System.out.println("Choose a meal type: ");
+            System.out.println("[1] Breakfast");
+            System.out.println("[2] Lunch");
+            System.out.println("[3] Dinner");
+            System.out.println("[4] Dessert ");
+            System.out.println("[5] Appetizer");
+            System.out.println("-".repeat(30));
+            System.out.print("Select Your Meal Type: ");
 
-    //     int pickrandomRecipe = scanner.nextInt();
+            String pickrandomRecipe = scanner.nextLine();
 
-    // }
+            switch (pickrandomRecipe.toLowerCase()) {
+                case "1":
+                    randomCategory = "Breakfast";
+                    break;
+                case "2":
+                    randomCategory = "Lunch";
+                    break;
+                case "3":
+                    randomCategory = "Dinner";
+                    break;
+                case "4":
+                    randomCategory = "Dessert";
+                    break;
+                case "5":
+                    randomCategory = "Appetizer";
+                    break;
+                case "x" :
+                    break RandomRecipes;
+                default:
+                    handleError();
+                    continue;
+            }
+            while (true) {
+
+                Recipes randomRecipe = FileHandler.generateRandomRecipe(randomCategory);
+                System.out.println("-".repeat(150));
+                System.out.print("Do you want to saved this recipe [Y/X]: ");
+                String toSaved = scanner.nextLine();
+
+                if(toSaved.equalsIgnoreCase("Y")) {
+                    try {
+                        FileHandler.serialize(randomRecipe, FilePathSaving);
+                    } catch (Exception e) {
+                        handleException(e);
+                    }
+
+                    break;
+                }
+                else if(toSaved.equalsIgnoreCase("X")) {
+                    clearScreen();
+                    break;
+                }
+                else {
+                    continue;
+                }
+
+            } 
+
+
+        }
+    }
 
     public static void clearScreen() {
         System.out.print("\033[H\033[2J\033[3J");
