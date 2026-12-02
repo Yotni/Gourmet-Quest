@@ -167,9 +167,9 @@ Using an IDE:
 1. Clone or download the GourmetQuest repository.
 2. Open the project folder in your preferred Java IDE.
 3. Allow the IDE to load or import the Maven project and its dependencies.
-4. Locate `Main.java` in the source folder.
+4. Locate `App.java` in the source folder.
 5. Make sure the required JSON data files are present in their expected locations.
-6. Run the `Main` class.
+6. Run the `App` class.
 
 ---
 
