@@ -117,6 +117,7 @@ public class App {
             }
 
             if (listOfResults.isEmpty()) {
+                System.out.println("-".repeat(150));
                 System.out.println("Your saved recipes is empty!");
             }
             else {
