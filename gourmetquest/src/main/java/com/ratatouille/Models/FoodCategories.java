@@ -21,7 +21,7 @@ public abstract class FoodCategories {
     public void gatheringIngredients (String ingredientPath, List<String> ingredientList) {
         while (true) {
             System.out.println("-".repeat(150));
-            System.out.print("Gather a Produced [X to Exit]:  ");
+            System.out.print("Gather a ingredient [X to Exit]:  ");
             String gatherIngredients = scanner.nextLine();
 
             if (gatherIngredients.equalsIgnoreCase("x")) {
